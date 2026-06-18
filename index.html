@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>For Us</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <canvas id="fireworks" aria-hidden="true"></canvas>
+    <div class="love-sky hidden" id="loveSky" aria-live="polite">CYRIL LOVES YOU</div>
+    <audio id="backgroundMusic" src="assets/feel-the-love.mp3" preload="auto"></audio>
+    <button class="music-toggle hidden" id="musicToggle" type="button" aria-label="Toggle music">Music</button>
+
+    <main class="app-shell">
+      <section class="scene active" id="startScene" aria-labelledby="startTitle">
+        <div class="ambient-photo photo-one">
+          <img src="assets/nv.jpg" alt="Mitchell close-up portrait">
+        </div>
+        <div class="ambient-photo photo-two">
+          <img src="assets/nvv.jpg" alt="Mitchell in blue and white">
+        </div>
+        <div class="intro-copy">
+          <p class="eyebrow">A little surprise</p>
+          <h1 id="startTitle">For the girl who became my favorite place.</h1>
+          <button class="primary-action" id="startButton" type="button">
+            <span>Start</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="scene" id="candlesScene" aria-labelledby="candlesTitle">
+        <div class="cake-wrap">
+          <p class="eyebrow">Make a wish</p>
+          <h2 id="candlesTitle">Blow out the candles</h2>
+          <div class="cake" aria-label="Birthday cake with candles">
+            <div class="candles" id="candles">
+              <span class="candle"><i></i></span>
+              <span class="candle"><i></i></span>
+              <span class="candle"><i></i></span>
+              <span class="candle"><i></i></span>
+              <span class="candle"><i></i></span>
+            </div>
+            <div class="frosting"></div>
+            <div class="cake-body"></div>
+            <div class="plate"></div>
+          </div>
+          <div class="meter" aria-hidden="true"><span id="blowMeter"></span></div>
+          <p class="status-text" id="micStatus">Allow voice, then blow gently toward the screen.</p>
+          <button class="ghost-action hidden" id="manualBlowButton" type="button">I blew them out</button>
+        </div>
+      </section>
+
+      <section class="scene" id="memoriesScene" aria-labelledby="memoriesTitle">
+        <div class="memories-header">
+          <p class="eyebrow">Every frame says us</p>
+          <h2 id="memoriesTitle">Look what we became.</h2>
+        </div>
+        <div class="memory-grid" id="memoryGrid" aria-live="polite"></div>
+        <button class="primary-action continue-action" id="letterButton" type="button">
+          <span>One more thing</span>
+        </button>
+      </section>
+
+      <section class="scene" id="letterScene" aria-labelledby="letterTitle">
+        <article class="letter-frame">
+          <div class="letter-scroll">
+            <p class="eyebrow">Before forever</p>
+            <h2 id="letterTitle">A birthday letter</h2>
+            <div class="letter-copy">
+              <p>Happy Birthday, Mitchell 🎉❤️</p>
+              <p>As I’m writing this, I keep thinking back to 23.08.2024  the day everything started. Ngl, I didn’t know that random day would turn into all these memories fr.</p>
+              <p>When I think about us, it’s not even “dates and conversations” only… it’s places.</p>
+              <p>That sunset spot we used to ride our bikes to 🚲🌅<br>Just sitting there watching the sky go crazy while time just… slowed down. And yeah, it was never really just about the sunset. It was about us.</p>
+              <p>Na pia tukienda kwa dam,,The rides there, the quiet moments, the random laughs, the “we’re just chilling but it feels like something” type of vibe.</p>
+              <p>And the forest 😭🌿<br>Our little “mini dates” lowkey felt like our own world. Nothing fancy, just us escaping everything else for a bit.</p>
+              <p>And the funny thing is… it’s never really the big moments you remember. It’s the small stuff  jokes, silence, random talks, just riding around like we had nowhere else to be.</p>
+              <p>I wrote you a letter 12 days before your birthday because I couldn’t wait till today. I just wanted my words to actually reach you on your day… like they were waiting with you. But to make it even special I made this for you,,but i'll still give you a letter</p>
+              <p>And now it’s finally here.<br>Thank you for being part of my story ❤️🙏<br>Like fr.</p>
+              <p>Happy Birthday, Mitchell 🎂🎉<br>I hope this year treats you better than ever and gives you everything you don’t even know you want yet🥺❤️</p>
+              <p>With love,<br>Cyril 💙</p>
+            </div>
+            <button class="primary-action letter-action" id="proposalButton" type="button">
+              <span>Open my question</span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <section class="scene" id="proposalScene" aria-labelledby="proposalTitle">
+        <div class="proposal-card">
+          <p class="eyebrow">My forever question</p>
+          <h2 id="proposalTitle">Will you marry me?</h2>
+          <div class="answer-row" id="answerRow">
+            <button class="yes-button" id="yesButton" type="button">Yes</button>
+            <button class="no-button" id="noButton" type="button">No</button>
+          </div>
+          <p class="final-message hidden" id="finalMessage">You just made me the happiest person alive. I love you, always.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
